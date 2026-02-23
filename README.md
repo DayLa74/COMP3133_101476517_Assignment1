@@ -6,9 +6,7 @@
 ### Course: COMP3133 – Full Stack Development II  
 ### Semester: Winter 2026  
 
----
-
-## 📌 Project Description
+## Project Description
 
 This project is a backend Employee Management System built using:
 
@@ -27,10 +25,7 @@ The application allows users to:
 - Search employees by ID
 - Search employees by designation or department
 
----
-
-## 🛠 Tech Stack
-
+## Tech Stack
 - Node.js
 - Express
 - Apollo GraphQL Server
@@ -40,8 +35,6 @@ The application allows users to:
 - bcryptjs (Password Encryption)
 - Cloudinary (Image Upload)
 - Postman (API Testing)
-
----
 
 ## Database Information
 
@@ -61,7 +54,7 @@ The application allows users to:
 
 ## Installation Instructions
 
-### 1. Clone Repository
+### 1. Clone Repository: https://github.com/DayLa74/COMP3133_101476517_Assignment1.git
 ### 2️. Install Dependencies: npm install
 ### 3️ Configure Environment Variables: Create a `.env` file and add:
 MONGO_URI=your_mongodb_connection_string
@@ -71,17 +64,14 @@ CLOUD_API_KEY=your_cloudinary_api_key
 CLOUD_API_SECRET=your_cloudinary_secret
 ### 4️ Run the Application: http://localhost:4000/graphql
 
-## 🧪 API Endpoints (GraphQL Operations)
-
+## API Endpoints (GraphQL Operations)
 ### 🔹 Queries
-
 - login
 - getAllEmployees
 - getEmployeeById
 - searchEmployee (by designation or department)
 
 ### 🔹 Mutations
-
 - signup
 - addEmployee
 - updateEmployee
@@ -93,15 +83,11 @@ Email: admin@test.com
 Password: 123456
 
 ## Testing
-
 - All APIs were tested using Postman
 - Screenshots included in submission document
 - Postman Collection exported and included
 
----
-
 ## Cloudinary Integration
-
 Employee profile pictures are uploaded and stored using:
 
 Cloudinary (https://cloudinary.com)
